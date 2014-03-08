@@ -1,1 +1,22 @@
-Welcome to the 2014-01-HUDIGAME-EunJaRim wiki!
+## '은자림' 팀 출사표
+
+염불보다 잿밥<br>
+과제보다 수익
+
+## milestone
+
+[[8주 간의 아름다운 노동]]<br>
+
+## 게임 컨셉
+[[Game Concept]]<br>
+[[1차 기획서_문서형]]<br>
+[[2차 기획서_문서형]]<br>
+
+## Rules
+[[憲法]]<br>
+[[학습법]]<br>
+
+## 팀원
+[[Dong Chan Shin]]<br>
+[[김덕철]]<br>
+[[정문철]]<br>
