@@ -4,6 +4,7 @@
 과제보다 수익
 
 ## milestone
+-추후 작성-
 
 ## 게임 컨셉
 [[Game Concept]]<br>
